@@ -1,55 +1,88 @@
-# Prerequisites
-*.d
 
-# Object files
+# =================================
+# ARCETRO - Operating System
+# =================================
+
+# Build directories
+/build/
+/build-*/
+/out/
+/dist/
+/output/
+/target/
+
+# Compiled objects and dependencies
 *.o
-*.ko
 *.obj
-*.elf
-
-# Linker output
-*.ilk
-*.map
-*.exp
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Libraries
-*.lib
+*.d
 *.a
-*.la
-*.lo
-
-# Shared objects (inc. Windows DLLs)
-*.dll
+*.lib
 *.so
-*.so.*
+*.dll
 *.dylib
 
-# Executables
+# Kernel and executable outputs
+*.elf
+*.map
+*.sym
 *.exe
-*.out
-*.app
-*.i*86
-*.x86_64
-*.hex
 
-# Debug files
-*.dSYM/
-*.su
-*.idb
-*.pdb
+# Disk images and generated boot media
+*.iso
+*.img
+*.qcow2
+*.vdi
+*.vmdk
 
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
+# Generated binaries
+*.bin
 
-# debug information files
-*.dwo
+# Debugging and profiling
+*.core
+*.dump
+*.prof
+*.gcda
+*.gcno
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# Python caches (if used by build tools)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# IDEs
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Editor backups
+*~
